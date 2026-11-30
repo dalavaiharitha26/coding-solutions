@@ -75,7 +75,7 @@ Chef takes 6 rides, so one is free. He pays for $5$ rides: $5 \cdot 10 = 50$, an
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T15:05:08.465Z  
+**Submitted:** 2026-11-30T15:06:26.468Z  
 
 ```java
 import java.util.*;
