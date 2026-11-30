@@ -9,14 +9,13 @@ class Codechef
 	Scanner sc=new Scanner(System.in);
 	int x=sc.nextInt(),p=sc.nextInt(),m=sc.nextInt();
 	int a=x*p;
-	if(x>5){
-	        a=a-p;
+	if(a>=m||x>5){
+	    a=a-10;
+	    System.out.println("YES");
 	}
-	 if(a<=m){
-	  System.out.println("YES");
-	}else{
-	    	  System.out.println("NO");
-	}
-     }
+	else{
+	     System.out.println("NO");
 	}
 
+	}
+}
