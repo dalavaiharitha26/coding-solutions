@@ -9,9 +9,11 @@ class Codechef
 	Scanner sc=new Scanner(System.in);
 	int x=sc.nextInt(),p=sc.nextInt(),m=sc.nextInt();
 	int a=x*p;
-	if(a>=m){
+	if(a>=m||x>5){
+	    a=a-10;
 	    System.out.println("YES");
-	}else{
+	}
+	else{
 	     System.out.println("NO");
 	}
 
