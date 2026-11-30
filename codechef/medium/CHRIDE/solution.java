@@ -10,7 +10,7 @@ class Codechef
 	int x=sc.nextInt(),p=sc.nextInt(),m=sc.nextInt();
 	int a=x*p;
 	if(x>5){
-	        a=a-10;
+	        a=a-p;
 	}
 	 if(a<=m){
 	  System.out.println("YES");
