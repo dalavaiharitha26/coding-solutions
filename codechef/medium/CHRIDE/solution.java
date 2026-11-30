@@ -10,13 +10,13 @@ class Codechef
 	int x=sc.nextInt(),p=sc.nextInt(),m=sc.nextInt();
 	int a=x*p;
 	if(x>5){
-	    a=a-10;
+	        a=a-10;
 	}
-	else if(a<=m){
-	     System.out.println("YES");
+	 if(a<=m){
+	  System.out.println("YES");
 	}else{
-	    System.out.println("NO");
+	    	  System.out.println("NO");
+	}
+     }
 	}
 
-	}
-}
