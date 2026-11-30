@@ -9,7 +9,7 @@ class Codechef
 	Scanner sc=new Scanner(System.in);
 	int x=sc.nextInt(),p=sc.nextInt(),m=sc.nextInt();
 	int a=x*p;
-	if(x>5){
+	if(x>=5){
 	        a=a-p;
 	}
 	 if(a<=m){
