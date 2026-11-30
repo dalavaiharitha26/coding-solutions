@@ -12,7 +12,7 @@ class Codechef
 	if(x>5){
 	    a=a-10;
 	}
-	else if(a==m){
+	else if(a<=m){
 	     System.out.println("YES");
 	}else{
 	    System.out.println("NO");
