@@ -9,8 +9,8 @@ class Codechef
 	        Scanner sc=new Scanner(System.in);
 	        int a=sc.nextInt(),b=sc.nextInt(),c=sc.nextInt();
 	        int sum=a+b+c;
-	        if(sum>=120&&a>35&&a>35&&c>35){
-	           stem.out.println("PASS");  
+	        if(sum>=120&&a>=35&&a>=35&&c>=35){
+	           System.out.println("PASS");  
 	        }
 	        else{
 	                System.out.println("FAIL");  
