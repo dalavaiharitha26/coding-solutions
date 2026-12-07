@@ -80,7 +80,7 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T14:22:48.084Z  
+**Submitted:** 2026-12-07T14:23:51.856Z  
 
 ```java
 import java.util.*;
