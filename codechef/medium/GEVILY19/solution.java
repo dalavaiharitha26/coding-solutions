@@ -13,9 +13,10 @@ class Codechef
 	         arr[i]=sc.nextInt();
 	     }
 	     int count=0;
-         for(int i=1;i<n;i++){
+         for(int i=1;i<arr.length;i++){
              if(arr[i]%2==0&&arr[i+1]%2!=0)
              count++;
-         }System.out.println(count);
+         }
+         System.out.println(count);
 	}
 }
