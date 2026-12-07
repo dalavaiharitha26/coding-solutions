@@ -78,7 +78,7 @@ Every number is written in red, so there are no switches.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T14:40:59.756Z  
+**Submitted:** 2026-12-07T14:43:25.731Z  
 
 ```java
 import java.util.*;
