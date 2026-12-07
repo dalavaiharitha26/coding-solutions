@@ -80,7 +80,7 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T14:18:06.839Z  
+**Submitted:** 2026-12-07T14:22:48.084Z  
 
 ```java
 import java.util.*;
@@ -91,9 +91,17 @@ class Codechef
 {
 	public static void main (String[] args) throws java.lang.Exception
 	{
-		// your code goes here
-
+		Scanner sc=new Scanner(System.in);
+		int f=sc.nextInt(),c=sc.nextInt(),g=sc.nextInt();
+		int cost=c*g;
+		if(cost>f){
+            System.out.println("A");
+	}else if(cost<f){
+	    System.out.println("B");
+	}else{
+	    System.out.println("equal");
 	}
+}
 }
 
 ```
