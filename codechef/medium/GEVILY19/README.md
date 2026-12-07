@@ -78,7 +78,7 @@ Every number is written in red, so there are no switches.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T14:44:55.182Z  
+**Submitted:** 2026-12-07T14:41:40.721Z  
 
 ```java
 import java.util.*;
@@ -97,7 +97,7 @@ class Codechef
 	     }
 	     int count=0;
          for(int i=0;i<n-1;i++){
-             if(arr[i]%2!=0&&arr[i+1]%2==0)
+             if(arr[i]%2==0&&arr[i+1]%2!=0)
              count++;
 	}
          System.out.println(count);
